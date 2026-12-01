@@ -1,7 +1,7 @@
 ariga.io/atlas v0.36.2-0.20250730182955-2c6300d0a3e1 h1:NPPfBaVZgz4LKBCIc0FbMogCjvXN+yGf7CZwotOwJo8=
 ariga.io/atlas v0.36.2-0.20250730182955-2c6300d0a3e1/go.mod h1:Ex5l1xHsnWQUc3wYnrJ9gD7RUEzG76P7ZRQp8wNr0wc=
-entgo.io/ent v0.14.7-0.20261014065818-8037bc89bcab h1:5MXYdScN6nck2aRfFDabwnjdlpqzfPQ1K8k29Bj9XpA=
-entgo.io/ent v0.14.7-0.20261014065818-8037bc89bcab/go.mod h1:3kyamCn/gVK3TJsyiocUlr0RF0IGjM+Lq5PHG9/DuN4=
+entgo.io/ent v0.14.7-0.20261201082223-45e5ec3dbb3c h1:YehJrH/MCZygJ+tdp9thJZeiuewZppe+XZWNA+VMkFs=
+entgo.io/ent v0.14.7-0.20261201082223-45e5ec3dbb3c/go.mod h1:xe3q6rFAL/v9KX8WaS5zKwKn359eokoI3qtGMzVJzWI=
 github.com/DATA-DOG/go-sqlmock v1.5.0 h1:Shsta01QNfFxHCfpW6YH2STWB0MudeXXEWMr20OEh60=
 github.com/DATA-DOG/go-sqlmock v1.5.0/go.mod h1:f/Ixk793poVmq4qj/V1dPUg2JEAKC73Q5eFN3EC/SaM=
 github.com/agext/levenshtein v1.2.3 h1:YB2fHEn0UJagG8T1rrWknE3ZQzWM06O8AMAatNn7lmo=
